@@ -25,3 +25,17 @@ body {
     text-wrap: balance;
   }
 }
+
+button {
+  transition: all 0.2s ease;
+}
+
+/* Hide scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
